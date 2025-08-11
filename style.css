@@ -1,0 +1,83 @@
+img {
+    width: 40px;
+}
+
+header {
+    background-color: #282828;
+    width: 1300px;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+footer{
+    background-color: #282828;
+    width: 1300px;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+nav {
+    color: white;
+    display: flex;
+    justify-content: flex-end;
+    width: 500px;
+    gap: 20px;
+}
+
+h1 {
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 88px;
+    line-height: 93px;
+    text-align: center;
+    width: 743px;
+    height: 186px;
+    margin: 40px auto;
+}
+
+#body {
+    width: 1300px;
+    height: 852px;
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.blog {
+    width: 393px;
+    height: 396px;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+
+    img {
+        width: 393px;
+        height: 230px;
+        border-radius: 20px;
+    }
+
+    h3 {
+        font-family: Inter;
+        font-weight: 600;
+        font-style: Semi Bold;
+        font-size: 28px;
+        width: 268px;
+        height: 34px;
+        text-align: center;
+    }
+
+    p {
+        font-family: Inter;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 14px;
+        line-height: 23px;
+        text-align: center;
+    }
+}
